@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MortgagePro — Mortgage solutions in the UAE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#0b6cf0; /* blue */
+      --muted:#6b7280;
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --radius:16px;
+      --max-w:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f1724;line-height:1.45}
+    .container{max-width:var(--max-w);margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:48px;height:48px;background:linear-gradient(135deg,var(--accent),#2bb673);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:18px}
+    .hero-card{background:var(--card);padding:28px;border-radius:var(--radius);box-shadow:0 6px 22px rgba(15,23,36,0.06)}
+    h1{font-size:28px;margin:0 0 10px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .features{display:flex;gap:12px;flex-wrap:wrap}
+    .feature{display:flex;gap:10px;align-items:center;background:#f2f6ff;padding:8px 10px;border-radius:10px;font-weight:600;color:var(--accent)}
+
+    /* Calculator */
+    .calc h3{margin-top:0}
+    .row{display:flex;gap:8px;margin-bottom:10px}
+    .row label{flex:1;display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type=range]{width:100%}
+    input[type=number], select, input[type=text]{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefb}
+    .btn{display:inline-block;padding:11px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn--primary{background:var(--accent);color:white}
+
+    /* Sections */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(15,23,36,0.04)}
+    .steps{display:flex;gap:12px;align-items:flex-start}
+    .step-num{width:36px;height:36px;border-radius:10px;background:#eef6ff;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    footer{margin-top:36px;padding:28px 0;color:var(--muted)}
+    .footer-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:640px){
+      .grid-3{grid-template-columns:1fr}
+      nav{display:none}
+      header{padding-bottom:8px}
+      .logo .mark{width:40px;height:40px}
+      h1{font-size:22px}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .kpi{display:flex;gap:8px;align-items:center}
+    .kpi strong{font-size:20px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">MP</div>
+        <div>
+          <div style="font-weight:800">MortgagePro</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Your trusted mortgage partner in the UAE</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#calculator">Calculator</a>
+        <a class="cta" href="#contact">Get a Quote</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="hero-card">
+          <h1>Home loans simplified — fast approvals, best rates in UAE</h1>
+          <p class="lead">We help residents and non-residents secure mortgages in Dubai, Abu Dhabi and across the UAE. Compare offers from leading banks and get a tailored plan.</p>
+
+          <div class="features">
+            <div class="feature">Quick approvals</div>
+            <div class="feature">Expert advisors</div>
+            <div class="feature">Free eligibility check</div>
+          </div>
+
+          <div style="display:flex;gap:12px;margin-top:18px;align-items:center">
+            <a href="#calculator" class="btn btn--primary">Calculate your EMI</a>
+            <a href="#contact" class="btn">Speak with an advisor</a>
+          </div>
+
+          <div style="display:flex;gap:18px;margin-top:22px;align-items:center">
+            <div class="kpi"><strong>95%</strong><div class="muted">Approval success</div></div>
+            <div class="kpi"><strong>150+</strong><div class="muted">Banks & lenders</div></div>
+            <div class="kpi"><strong>10k+</strong><div class="muted">Happy clients</div></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="calc hero-card" id="calculator">
+        <h3>Mortgage Calculator</h3>
+        <div class="row"><label>Property value (AED)</label><input id="price" type="number" value="1200000" min="100000" step="1000"></div>
+        <div class="row"><label>Down payment (AED)</label><input id="down" type="number" value="240000" min="0" step="1000"></div>
+        <div class="row"><label>Loan term (years)</label><select id="years"><option>10</option><option selected>20</option><option>25</option><option>30</option></select></div>
+        <div class="row"><label>Interest rate (% per year)</label><input id="rate" type="number" value="4.5" step="0.01"></div>
+
+        <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+          <a class="btn btn--primary" id="calcBtn">Compute EMI</a>
+          <div style="flex:1;text-align:right">
+            <div class="muted">Monthly EMI</div>
+            <div style="font-weight:800;font-size:18px" id="emi">AED 5,000</div>
+          </div>
+        </div>
+
+        <script>
+          function formatAED(n){ return 'AED ' + n.toLocaleString('en-US',{maximumFractionDigits:0}); }
+          function compute(){
+            const price = Number(document.getElementById('price').value) || 0;
+            const down = Number(document.getElementById('down').value) || 0;
+            const years = Number(document.getElementById('years').value) || 20;
+            const rate = Number(document.getElementById('rate').value) || 4.5;
+            const principal = Math.max(0, price - down);
+            const monthlyRate = rate / 100 / 12;
+            const n = years * 12;
+            let emi = 0;
+            if(monthlyRate === 0) emi = principal / n;
+            else emi = (principal * monthlyRate * Math.pow(1+monthlyRate,n)) / (Math.pow(1+monthlyRate,n)-1);
+            document.getElementById('emi').textContent = formatAED(Math.round(emi));
+          }
+          document.getElementById('calcBtn').addEventListener('click', compute);
+          // compute on input change as well (debounced)
+          ['price','down','rate','years'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{ setTimeout(compute,200); }));
+          compute();
+        </script>
+      </aside>
+    </section>
+
+    <section id="services" style="margin-top:26px">
+      <div class="grid-3">
+        <div class="card">
+          <h4>Home Purchase Loans</h4>
+          <p class="muted">Competitive mortgage rates for first-time buyers and investors with easy documentation and fast processing.</p>
+        </div>
+        <div class="card">
+          <h4>Refinance & Balance Transfer</h4>
+          <p class="muted">Lower your monthly payments by switching to a better rate or restructure your mortgage term.</p>
+        </div>
+        <div class="card">
+          <h4>Investment Property Financing</h4>
+          <p class="muted">Tailored solutions and lender introductions for UAE investment properties.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" style="margin-top:22px">
+      <div class="card">
+        <h3>How it works</h3>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px">
+          <div class="steps">
+            <div class="step-num">1</div>
+            <div>
+              <div style="font-weight:700">Free eligibility check</div>
+              <div class="muted">Tell us about your salary, property and desired loan amount.</div>
+            </div>
+          </div>
+
+          <div class="steps">
+            <div class="step-num">2</div>
+            <div>
+              <div style="font-weight:700">Compare lenders</div>
+              <div class="muted">We present offers from multiple banks so you get the best price and features.</div>
+            </div>
+          </div>
+
+          <div class="steps">
+            <div class="step-num">3</div>
+            <div>
+              <div style="font-weight:700">Apply & close</div>
+              <div class="muted">We support documentation, submission and follow-up until disbursement.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:20px">
+      <div class="card">
+        <h3>Contact an advisor</h3>
+        <form id="contactForm" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <input type="text" placeholder="Full name" name="name" required style="grid-column:span 1;padding:10px;border-radius:8px;border:1px solid #e6eefb">
+          <input type="text" placeholder="Phone / WhatsApp" name="phone" required style="grid-column:span 1;padding:10px;border-radius:8px;border:1px solid #e6eefb">
+          <input type="email" placeholder="Email" name="email" style="grid-column:span 1;padding:10px;border-radius:8px;border:1px solid #e6eefb">
+          <input type="text" placeholder="Property value (AED)" name="prop" style="grid-column:span 1;padding:10px;border-radius:8px;border:1px solid #e6eefb">
+          <textarea name="message" placeholder="Brief message" style="grid-column:span 2;padding:10px;border-radius:8px;border:1px solid #e6eefb" rows="4"></textarea>
+          <div style="grid-column:span 2;display:flex;justify-content:space-between;align-items:center">
+            <div class="muted">We will never share your details.</div>
+            <button type="submit" class="btn btn--primary">Request a callback</button>
+          </div>
+        </form>
+
+        <script>
+          document.getElementById('contactForm').addEventListener('submit', function(e){
+            e.preventDefault();
+            alert('Thanks! Your request has been received. We will contact you shortly.');
+            this.reset();
+          });
+        </script>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-grid">
+        <div style="min-width:220px">
+          <div style="font-weight:800">MortgagePro</div>
+          <div class="muted" style="margin-top:6px">Al Barsha, Dubai · Phone: +971 58 553 6889 · Email: info@mortgagepro.ae</div>
+        </div>
+        <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+          <a href="#" class="muted">Privacy</a>
+          <a href="#" class="muted">Terms</a>
+          <a href="#" class="muted">Sitemap</a>
+        </div>
+      </div>
+      <div style="margin-top:18px;font-size:13px" class="muted">© MortgagePro — All rights reserved</div>
+    </footer>
+  </div>
+</body>
+</html>
